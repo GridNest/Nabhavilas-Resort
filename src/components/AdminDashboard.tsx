@@ -11,10 +11,8 @@ import {
   Link2,
   LogOut,
   Mail,
-  MessageSquarePlus,
   RefreshCw,
   Search,
-  ShieldCheck,
   Sparkles,
   Trash2,
 } from "lucide-react";
@@ -894,38 +892,6 @@ export function AdminDashboard({
               )}
             </div>
           </div>
-        </section>
-
-        {/* Subtle Phase-2 GridNest Upgrade Roadmap */}
-        <section className="flex flex-wrap items-center justify-between gap-4 border border-gold/30 bg-obsidian p-6 text-ivory">
-          <div className="flex items-start gap-3">
-            <MessageSquarePlus className="mt-0.5 h-5 w-5 shrink-0 text-gold-light" />
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-light">
-                Phase-2 Expansion Ready · GridNest Web Solutions
-              </p>
-              <p className="mt-1 text-xs leading-relaxed text-ivory/80">
-                Modular architecture ready to unlock{" "}
-                <span className="font-medium text-ivory">
-                  Instant WhatsApp Lead Alerts (PulseChat API)
-                </span>
-                ,{" "}
-                <span className="font-medium text-ivory">
-                  Self-Service Suites &amp; Gallery CMS
-                </span>
-                , and{" "}
-                <span className="font-medium text-ivory">
-                  Automated Daily Cloud Backups
-                </span>{" "}
-                whenever management decides to scale.
-              </p>
-            </div>
-          </div>
-
-          <span className="inline-flex items-center gap-1.5 border border-gold-light/40 px-3.5 py-2 text-[10px] uppercase tracking-[0.2em] text-gold-light">
-            <ShieldCheck className="h-3.5 w-3.5" />
-            <span>Base Plan Active</span>
-          </span>
         </section>
       </main>
     </div>
