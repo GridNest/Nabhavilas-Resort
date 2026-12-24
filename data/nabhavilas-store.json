@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "bookingEngineUrl": "",
+    "bookingButtonLabel": "Book Now",
+    "passQueryParams": true,
+    "notificationEmail": "reservations@nabhavilas.com",
+    "reservationPhone": "+91 734 250 8900",
+    "whatsappConciergeNumber": "+91 98260 50890",
+    "updatedAt": "2026-12-24T12:00:00.000Z"
+  },
+  "inquiries": [
+    {
+      "id": "inq-101",
+      "referenceCode": "NBV-2026-1041",
+      "type": "wedding_banquet",
+      "fullName": "Rajeshwar Singhania & Family",
+      "email": "singhania.events@example.com",
+      "phone": "+91 98201 44510",
+      "checkIn": "2027-02-14",
+      "checkOut": "2027-02-17",
+      "guestsCount": "420 Guests · Full Palace Buyout",
+      "suiteOrVenuePreference": "Swarna Bagh Palace Lawn + Darbar-e-Nabha",
+      "message": "Looking to host a 3-day royal destination wedding in Ujjain with 45 rooms, sangeet dinner at Darbar Hall, and morning pheras facing the palace courtyard.",
+      "status": "proposal_sent",
+      "staffNotes": "Shared heritage wedding deck & curated Malwa menu tasting dates.",
+      "emailAlertSentTo": "reservations@nabhavilas.com",
+      "emailAlertPreview": {
+        "subject": "[New Wedding Lead] Rajeshwar Singhania & Family — 420 Guests",
+        "sentAt": "2026-12-23T14:30:00.000Z",
+        "channel": "Email (Active)"
+      },
+      "createdAt": "2026-12-23T14:30:00.000Z",
+      "updatedAt": "2026-12-24T09:15:00.000Z"
+    },
+    {
+      "id": "inq-102",
+      "referenceCode": "NBV-2026-1042",
+      "type": "stay",
+      "fullName": "Dr. Ananya & Vikramaditya Rao",
+      "email": "ananya.rao@example.com",
+      "phone": "+91 99002 78112",
+      "checkIn": "2027-01-10",
+      "checkOut": "2027-01-13",
+      "guestsCount": "2 Adults",
+      "suiteOrVenuePreference": "Suryavanshi Courtyard Pool Villa",
+      "message": "Visiting Ujjain for Shri Mahakaleshwar Bhasma Aarti darshan. Would appreciate dawn temple transfer and pure sattvik breakfast in-villa.",
+      "status": "new",
+      "staffNotes": "Priority VIP darshan concierge follow-up scheduled.",
+      "emailAlertSentTo": "reservations@nabhavilas.com",
+      "emailAlertPreview": {
+        "subject": "[New Stay Inquiry] Dr. Ananya & Vikramaditya Rao — Suryavanshi Pool Villa",
+        "sentAt": "2026-12-24T10:12:00.000Z",
+        "channel": "Email (Active)"
+      },
+      "createdAt": "2026-12-24T10:12:00.000Z",
+      "updatedAt": "2026-12-24T10:12:00.000Z"
+    },
+    {
+      "id": "inq-103",
+      "referenceCode": "NBV-2026-1043",
+      "type": "corporate",
+      "fullName": "Siddharth Malhotra (Indore Infra Group)",
+      "email": "s.malhotra@example.com",
+      "phone": "+91 98260 11294",
+      "checkIn": "2027-01-22",
+      "checkOut": "2027-01-24",
+      "guestsCount": "38 Executives",
+      "suiteOrVenuePreference": "Mantrana Executive Boardroom + 20 Suites",
+      "message": "Annual leadership board offsite near Indore/Ujjain. Require boardroom AV setup, gala courtyard dinner at Swarna Mahal, and airport transfers.",
+      "status": "contacted",
+      "staffNotes": "Spoke with executive assistant; awaiting final rooming list.",
+      "emailAlertSentTo": "reservations@nabhavilas.com",
+      "emailAlertPreview": {
+        "subject": "[New Corporate Lead] Siddharth Malhotra — 38 Executives Offsite",
+        "sentAt": "2026-12-24T15:45:00.000Z",
+        "channel": "Email (Active)"
+      },
+      "createdAt": "2026-12-24T15:45:00.000Z",
+      "updatedAt": "2026-12-24T16:10:00.000Z"
+    }
+  ]
+}

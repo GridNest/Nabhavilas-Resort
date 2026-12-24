@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #faf7f2;
+  --sandstone: #f2ebe0;
+  --sandstone-deep: #e6dccb;
+  --obsidian: #151210;
+  --espresso: #261f1b;
+  --taupe: #6d6157;
+  --gold: #b68d40;
+  --gold-light: #d2ae66;
+  --emerald: #193832;
+}
+
+@theme inline {
+  --color-ivory: var(--ivory);
+  --color-sandstone: var(--sandstone);
+  --color-sandstone-deep: var(--sandstone-deep);
+  --color-obsidian: var(--obsidian);
+  --color-espresso: var(--espresso);
+  --color-taupe: var(--taupe);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-emerald: var(--emerald);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--espresso);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Luxury parallax backdrop for desktop; clean responsive fallback on touch devices */
+.parallax-backdrop {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+@media (min-width: 1024px) {
+  .parallax-backdrop {
+    background-attachment: fixed;
+  }
+}
+
+@keyframes slowHeroZoom {
+  0% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+  100% {
+    transform: scale(1.02);
+  }
+}
+
+.animate-hero-zoom {
+  animation: slowHeroZoom 28s ease-in-out infinite;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Refined selection and subtle scrollbar */
+::selection {
+  background-color: rgba(182, 141, 64, 0.22);
+  color: #151210;
+}
